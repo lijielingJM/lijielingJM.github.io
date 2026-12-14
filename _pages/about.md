@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-李杰铃，男，集美大学计算机工程学院副教授，博士毕业于厦门大学，导师为肖亮教授。在网络通信安全领域发表论文30余篇，近五年以第一作者在IEEE TIFS、TMC、TCOM、电子学报、电子与信息学报、ICC和GLOBECOM等高水平期刊和会议上发表论文10余篇，授权国家发明专利4项，获福建省计算机学会优秀学术论文奖，国家奖学金(3次)，参与多项国家自然科学基金项目。担任IEEE ICC和ISPA等学术会议的程序委员会委员以及IEEE TDSC、TII、TMC、TWC、TCOM和INFOCOM等期刊与会议审稿人。
+李杰铃，男，集美大学计算机工程学院副教授，博士毕业于厦门大学，导师为肖亮教授。在网络通信安全领域发表论文30余篇，近五年以第一作者在IEEE TIFS、TMC、TCOM、电子学报、电子与信息学报、ICC和GLOBECOM等高水平期刊和会议上发表论文10余篇，授权国家发明专利4项，获福建省计算机学会优秀学术论文奖，3次国家奖学金，参与多项国家自然科学基金项目。担任IEEE ICC和ISPA等学术会议的程序委员会委员、福建省网络空间安全学会青年理事以及IEEE TDSC、TII、TMC、TWC、TCOM和INFOCOM等期刊与会议审稿人。
 
 
 # Publications
